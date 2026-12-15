@@ -116,7 +116,7 @@ const projects = [
     title: "Self-Healing Agent Infrastructure",
     image: SelfHealingImage,
     description:
-      "An experimental Go-based workflow orchestration system comparing automated recovery policies across 2,000 workflow executions. Fixed Retry achieved the highest mean success rate of 84.4%, highlighting trade-offs in adaptive recovery.",
+      "An experimental Go-based workflow orchestration system comparing automated recovery policies across 2,000 workflow executions. Automated recovery raised workflow success from 44.8% to over 82%; the policies differed in recovery time and throughput rather than in success rate.",
     tech: [
       "Golang",
       "Redis",

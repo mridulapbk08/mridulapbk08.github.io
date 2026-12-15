@@ -29,9 +29,10 @@ const SelfHealingProjectPage = () => {
         {
           title: "Benchmarking & Monitoring",
           content:
-            "Evaluated the platform using 620+ workflow executions, achieving an 84.5% workflow success rate while automatically recovering 239 failed tasks. Built dashboards for throughput, recovery latency, worker utilization, and task distribution.",
+            "Evaluated four recovery strategies over 20 benchmark runs and 2,000 workflow executions under controlled failure injection. Automated recovery raised the workflow success rate from 44.8% to between 82.4% and 84.4%; the three recovery strategies could not be distinguished on success rate, but differed in recovery time and throughput. Built dashboards for throughput, recovery latency, worker utilization, and task distribution.",
         },
       ]}
+      paperUrl="https://doi.org/10.5281/zenodo.23428728"
       githubUrl="https://github.com/mridulapbk08/self-healing-agent-infra"
     />
   );

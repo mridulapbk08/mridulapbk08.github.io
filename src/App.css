@@ -1628,6 +1628,45 @@ img {
   line-height: 1.68;
 }
 
+/* Experience card header: year and company logo */
+
+.experience-card-top {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 13px;
+
+  margin-bottom: 16px;
+}
+
+.experience-card-top .experience-year {
+  padding-top: 0;
+
+  text-align: left;
+}
+
+.experience-card-top img {
+  width: 49px;
+  height: 49px;
+
+  padding: 7px;
+
+  flex-shrink: 0;
+
+  border:
+    1px solid
+    var(--border);
+
+  border-radius: 13px;
+
+  background: #ffffff;
+
+  object-fit: contain;
+}
+
 /* =====================================================
    EDUCATION
 ===================================================== */

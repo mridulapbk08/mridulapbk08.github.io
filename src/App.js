@@ -100,7 +100,7 @@ const projects = [
     title: "VERA-SE",
     image: VeraSEImage,
     description:
-      "A verification-guided autonomous software repair framework that evaluates LLM-generated patches using behavioral tests, structural checks, and risk-aware acceptance decisions.",
+      "A verification-guided software repair framework for LLM-generated patches. On a controlled benchmark of 240 candidates, the full verifier cut false acceptance from 74.7% (visible tests only) to 0%, with one false rejection; a ten-defect real-world pilot exposed a transfer gap.",
     tech: [
       "Python",
       "LLMs",

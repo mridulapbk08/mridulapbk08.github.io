@@ -1941,6 +1941,18 @@ img {
   letter-spacing: -0.025em;
 }
 
+.certification-dates {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #6d788a;
+
+  font-size: 0.74rem;
+
+  font-weight: 600;
+}
+
 .certification-card > span {
   display: inline-block;
 

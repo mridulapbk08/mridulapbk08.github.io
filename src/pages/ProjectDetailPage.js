@@ -141,7 +141,7 @@ const ProjectDetailPage = ({
             >
               <div className="project-detail-repository-copy">
                 <p className="project-detail-repository-label">
-                  RESEARCH ARTIFACTS
+                  {paperUrl ? "RESEARCH ARTIFACTS" : "SOURCE CODE"}
                 </p>
 
                 <h2>
@@ -149,8 +149,9 @@ const ProjectDetailPage = ({
                 </h2>
 
                 <p className="project-detail-repository-description">
-                  Read the research preprint and explore the implementation,
-                  source code, experiments, and supporting project materials.
+                  {paperUrl
+                    ? "Read the research preprint and explore the implementation, source code, experiments, and supporting project materials."
+                    : "Explore the implementation and source code on GitHub."}
                 </p>
               </div>
 

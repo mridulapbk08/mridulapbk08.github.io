@@ -5,7 +5,7 @@ const SelfHealingProjectPage = () => {
   return (
     <ProjectDetailPage
       eyebrow="DISTRIBUTED SYSTEMS · RESEARCH"
-      title="Self-Healing Agent Infrastructure"
+      title="Self-Healing Workflow Orchestration Framework"
       description="A fault-tolerant workflow orchestration platform designed to detect failures, automatically apply recovery strategies, and improve reliability across distributed task execution."
       tech={[
         "Golang",

@@ -6,7 +6,7 @@ const SocialDistanceProjectPage = () => {
   return (
     <ProjectDetailPage
       eyebrow="COMPUTER VISION"
-      title="Social Distance & Face Mask Detection"
+      title="Social Distance & Face Mask Tracker"
       description="A real-time computer-vision monitoring system designed to detect face-mask usage and social-distancing violations from video streams."
       tech={[
         "Python",

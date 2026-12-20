@@ -113,7 +113,7 @@ const projects = [
   },
   {
     category: "Distributed Systems · Research",
-    title: "Self-Healing Agent Infrastructure",
+    title: "Self-Healing Workflow Orchestration Framework",
     image: SelfHealingImage,
     description:
       "An experimental Go-based workflow orchestration system comparing automated recovery policies across 2,000 workflow executions. Automated recovery raised workflow success from 44.8% to over 82%; the policies differed in recovery time and throughput rather than in success rate.",
@@ -167,7 +167,7 @@ const projects = [
     description:
       "A database-driven rental management system using optimized SQL design, views, stored procedures, indexes, triggers, encryption, CRUD interfaces, and Power BI visualization.",
     tech: [
-      "SQL",
+      "SQL Server",
       "JavaScript",
       "Power BI",
       "Database Design",
@@ -179,22 +179,22 @@ const projects = [
     title: "Day Care Management System",
     image: DaycareImage,
     description:
-      "A Java-based student information system for managing records, immunization data, performance tracking, and CSV-based data operations through a desktop interface.",
-    tech: ["Java", "Swing", "SQL", "CSV"],
+      "A Java Swing desktop application for a day care center, managing student and teacher records, immunization tracking, and CSV data import, with data stored in a db4o object database.",
+    tech: ["Java", "Swing", "db4o", "CSV"],
     link: "/projects/day-care-system",
   },
   {
-    category: "Web Engineering · AI",
+    category: "Web Engineering",
     title: "Pro Shop",
     image: ProShopImage,
     description:
-      "A full-stack e-commerce application featuring product management, simulated PayPal transactions, reviews, and sentiment analysis to surface customer feedback.",
+      "A full-stack MERN e-commerce application for sports equipment, with product search, cart and checkout, PayPal sandbox payments, customer reviews and ratings, and an admin dashboard for products, users, and orders.",
     tech: [
       "React",
+      "Redux",
       "Node.js",
       "MongoDB",
       "PayPal",
-      "NLP",
     ],
     link: "/projects/pro-shop",
   },
@@ -202,7 +202,7 @@ const projects = [
 
 const experiences = [
   {
-    year: "2026 — Present",
+    year: "Feb 2026 — Present",
     company: "Mindlance Inc.",
     role: "Software Development Engineer",
     logo: mindlanceLogo,
@@ -216,21 +216,21 @@ const experiences = [
     ],
   },
   {
-    year: "2024",
+    year: "Sep — Dec 2024",
     company: "Mindlance Inc.",
-    role: "Software Development Engineer Intern",
+    role: "Software Development Engineer Co-op",
     logo: mindlanceLogo,
     description:
-      "Developed Golang backend services for an automated job-application platform, including APIs, asynchronous processing, workflow automation, scheduling, and reliability improvements.",
+      "Developed Go, Echo, and MySQL backend services and Playwright-based automation for an automated job-application platform, improving query speed by 50% and cutting asynchronous processing from five minutes to 30 seconds.",
     tech: [
       "Golang",
-      "Backend",
-      "REST APIs",
+      "MySQL",
+      "Playwright",
       "Automation",
     ],
   },
   {
-    year: "2021 — 2023",
+    year: "Oct 2021 — Sep 2023",
     company: "Accenture",
     role: "Application Development Analyst",
     logo: accentureLogo,
@@ -244,22 +244,29 @@ const experiences = [
     ],
   },
   {
-    year: "2020",
-    company: "CS Soft Solutions",
-    role: "Software Development Intern",
-    logo: CsSoftSolutionLogo,
-    description:
-      "Added dynamic functionality to the Diving Specials application and collaborated with the development team on user-facing software modules.",
-    tech: [],
-  },
-  {
-    year: "2019",
+    year: "Mar — Jul 2021",
     company: "Tech Mahindra",
     role: "Software Development Intern",
     logo: mahindraLogo,
     description:
       "Worked on an ERP application for CPWD focused on workflow automation, task scheduling, and centralized information management.",
-    tech: [],
+    tech: [
+      "SQL",
+      "SAP ERP",
+    ],
+  },
+  {
+    year: "Jun — Jul 2020",
+    company: "CS Soft Solutions",
+    role: "Software Development Intern",
+    logo: CsSoftSolutionLogo,
+    description:
+      "Added dynamic functionality to the Diving Specials application and collaborated with the development team on user-facing software modules.",
+    tech: [
+      "AngularJS",
+      "ASP.NET MVC",
+      "SQL Server",
+    ],
   },
 ];
 
@@ -268,18 +275,21 @@ const certifications = [
     slug: "google-cloud-associate-engineer",
     provider: "Google Cloud",
     title: "Associate Cloud Engineer",
+    dates: "Issued Apr 2023 · Expired Apr 2026",
     image: Certification1Image,
   },
   {
     slug: "azure-fundamentals",
     provider: "Microsoft Azure",
     title: "Azure Fundamentals",
+    dates: "Issued May 2023",
     image: Certification2Image,
   },
   {
     slug: "azure-administrator",
     provider: "Microsoft Azure",
-    title: "Azure Administrator",
+    title: "Azure Administrator Associate",
+    dates: "Issued Jun 2023 · Expired Jun 2024",
     image: Certification3Image,
   },
 ];
@@ -337,7 +347,7 @@ function HomePage() {
             <div className="hero-stats">
               <div>
                 <strong>3</strong>
-                <span>Research projects</span>
+                <span>Research preprints</span>
               </div>
 
               <div>
@@ -346,8 +356,8 @@ function HomePage() {
               </div>
 
               <div>
-                <strong>3</strong>
-                <span>Cloud certifications</span>
+                <strong>200+</strong>
+                <span>TAs mentored</span>
               </div>
             </div>
           </div>
@@ -591,12 +601,12 @@ function HomePage() {
           <div className="education-grid">
             <article className="education-card" data-aos="fade-up">
               <span className="education-year">
-                2023 — 2025
+                Sep 2023 — Dec 2025
               </span>
 
               <h3>Northeastern University</h3>
               <h4>
-                Master of Science in Computer Software Engineering
+                Master of Science in Software Engineering Systems
               </h4>
 
               <p className="school-location">
@@ -629,7 +639,7 @@ function HomePage() {
               </h3>
 
               <h4>
-                Bachelor of Technology in Computer Science
+                Bachelor of Technology in Computer Science and Engineering
               </h4>
 
               <p className="school-location">
@@ -687,6 +697,10 @@ function HomePage() {
                 <p>{certification.provider}</p>
                 <h3>{certification.title}</h3>
 
+                <small className="certification-dates">
+                  {certification.dates}
+                </small>
+
                 <span>
                   View certification ↗
                 </span>
@@ -718,10 +732,10 @@ function HomePage() {
               <h3>Graduate Teaching & Mentorship</h3>
 
               <p>
-                Served as a Graduate Lead Teaching Assistant
-                and Teaching Assistant at Northeastern University,
-                supporting and mentoring more than 220 students
-                across graduate-level coursework.
+                Served as Graduate Lead Teaching Assistant for
+                Object-Oriented Design in Java and Teaching Assistant
+                for Design Patterns in Java at Northeastern University,
+                supporting more than 220 students.
               </p>
             </article>
 
@@ -734,10 +748,10 @@ function HomePage() {
               <h3>Teaching Assistant Peer Mentor</h3>
 
               <p>
-                Selected as a TA Peer Mentor, supporting
-                approximately 200 teaching assistants through
-                onboarding, guidance, peer support, and academic
-                community development.
+                Selected as a TA Peer Mentor for Multidisciplinary
+                Graduate Engineering, mentoring more than 200 teaching
+                assistants across campuses through training resources
+                and sessions on effective teaching and academic integrity.
               </p>
             </article>
 
@@ -747,12 +761,13 @@ function HomePage() {
               data-aos-delay="120"
             >
               <span>03</span>
-              <h3>Professional & Technical Leadership</h3>
+              <h3>Honors & Awards</h3>
 
               <p>
-                Recognized for engineering contributions and
-                involved in technical, student leadership, and
-                community initiatives.
+                Teaching Assistant Excellence Award, Northeastern
+                University (2026); ACE Awards at Accenture in 2022
+                and 2023; and an accelerated promotion at Accenture
+                in 2022.
               </p>
             </article>
           </div>

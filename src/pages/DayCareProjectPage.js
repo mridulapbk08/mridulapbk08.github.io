@@ -5,19 +5,19 @@ const DayCareProjectPage = () => {
   return (
     <ProjectDetailPage
       eyebrow="INFORMATION SYSTEMS"
-      title="Day Care System"
-      description="A Java-based student information system for collecting and managing student records, immunization information, performance data, and CSV-based workflows."
+      title="Day Care Management System"
+      description="A Java Swing desktop application for a day care center, managing student and teacher records, immunization information, performance data, and CSV-based workflows, with data stored in a db4o object database."
       tech={[
         "Java",
         "Swing",
-        "SQL",
+        "db4o",
         "CSV",
       ]}
       sections={[
         {
           title: "Student Data Collection",
           content:
-            "The application streamlines student data collection by capturing essential details and maintaining structured student information using Java, Swing, and SQL.",
+            "The application streamlines student data collection by capturing essential details and maintaining structured student information using Java, Swing, and a db4o object database.",
         },
         {
           title: "Immunization & Performance Tracking",

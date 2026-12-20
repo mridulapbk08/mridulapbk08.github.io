@@ -5,7 +5,7 @@ const CloudProjectPage = () => {
   return (
     <ProjectDetailPage
       eyebrow="CLOUD ENGINEERING"
-      title="Cloud Native Web App"
+      title="Cloud-Native Web Application"
       description="A scalable Flask application deployed on Google Cloud with REST APIs, serverless email verification, automated CI/CD pipelines, and infrastructure managed through Terraform."
       tech={[
         "Python",

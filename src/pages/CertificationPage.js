@@ -19,8 +19,8 @@ const certificationData = {
     provider: "Google Cloud",
     title: "Associate Cloud Engineer",
     image: Certification1Image,
-    verificationUrl:
-      "https://www.credential.net/8751610d-f100-42a8-830b-83320b268a78#acc.BoUTfKzS",
+    issued: "April 2023",
+    expired: "April 2026",
     description:
       "Google Cloud certification covering deployment, management, monitoring, and operation of cloud solutions on Google Cloud.",
   },
@@ -29,6 +29,7 @@ const certificationData = {
     provider: "Microsoft Azure",
     title: "Azure Fundamentals",
     image: Certification2Image,
+    issued: "May 2023",
     verificationUrl:
       "https://www.credly.com/badges/3ca5d54b-a780-4af8-85f7-b3c988613943/linked_in_profile",
     description:
@@ -37,8 +38,10 @@ const certificationData = {
 
   "azure-administrator": {
     provider: "Microsoft Azure",
-    title: "Azure Administrator",
+    title: "Azure Administrator Associate",
     image: Certification3Image,
+    issued: "June 2023",
+    expired: "June 2024",
     verificationUrl:
       "https://www.credly.com/badges/05ffb555-e0fb-430d-9512-de62f6563ffd/public_url",
     description:
@@ -117,13 +120,21 @@ const CertificationPage = () => {
                 <strong>{certification.provider}</strong>
               </div>
 
-              <div className="certificate-divider" />
+              <div className="certificate-info-block">
+                <span>Issued</span>
+                <strong>{certification.issued}</strong>
+              </div>
 
-              <p className="certificate-info-copy">
-                This certification is displayed directly inside
-                the portfolio so visitors can view it without
-                leaving the site.
-              </p>
+              {certification.expired && (
+                <div className="certificate-info-block">
+                  <span>Expired</span>
+                  <strong>{certification.expired}</strong>
+                </div>
+              )}
+
+              {certification.verificationUrl && (
+                <div className="certificate-divider" />
+              )}
 
               {certification.verificationUrl && (
                 <a

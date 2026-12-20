@@ -8,7 +8,7 @@ const CarRentalProjectPage = () => {
       title="Car Rental System"
       description="A database-driven car rental management system designed around optimized SQL architecture, secure data handling, workflow automation, and operational visualization."
       tech={[
-        "SQL",
+        "SQL Server",
         "JavaScript",
         "Power BI",
         "Database Design",

@@ -4,15 +4,15 @@ import ProjectDetailPage from "./ProjectDetailPage";
 const ProShopProjectPage = () => {
   return (
     <ProjectDetailPage
-      eyebrow="WEB ENGINEERING · APPLIED AI"
+      eyebrow="WEB ENGINEERING"
       title="Pro Shop"
-      description="A full-stack e-commerce application combining product and order management with simulated PayPal transactions and sentiment analysis for customer reviews."
+      description="A full-stack MERN e-commerce application for sports equipment, combining product search, cart and order management, PayPal sandbox payments, customer reviews and ratings, and an admin dashboard."
       tech={[
         "React",
         "Node.js",
         "MongoDB",
         "PayPal",
-        "Sentiment Analysis",
+        "Redux",
       ]}
       sections={[
         {
@@ -23,12 +23,12 @@ const ProShopProjectPage = () => {
         {
           title: "Payment Workflow",
           content:
-            "The application integrates a simulated PayPal payment gateway to demonstrate secure checkout and transaction workflows.",
+            "The application integrates the PayPal sandbox to demonstrate the checkout and payment workflow without real transactions.",
         },
         {
-          title: "Sentiment Analysis",
+          title: "Reviews & Administration",
           content:
-            "Sentiment Analysis is applied to product reviews to highlight positive and negative customer feedback based on keywords, helping users make more informed purchasing decisions.",
+            "Signed-in customers can rate and review products, and an admin dashboard lets administrators manage products, users, and orders.",
         },
       ]}
       githubUrl="https://github.com/mridulapbk/ProShop-E-Commerce-main"

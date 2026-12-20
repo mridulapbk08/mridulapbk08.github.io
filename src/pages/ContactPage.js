@@ -28,7 +28,10 @@ const ContactPage = () => {
             I'm eager to connect and explore new possibilities!
           </p>
           <p>
-            <strong>Email:</strong> prabhakar.m@northeastern.edu
+            <strong>Email:</strong>{" "}
+            <a href="mailto:prabhakar.m@northeastern.edu">
+              prabhakar.m@northeastern.edu
+            </a>
           </p>
           <p>
             <strong>LinkedIn:</strong>{" "}
@@ -38,6 +41,16 @@ const ContactPage = () => {
               rel="noopener noreferrer"
             >
               https://www.linkedin.com/in/mridula-prabhakar-b28b24208/
+            </a>
+          </p>
+          <p>
+            <strong>GitHub:</strong>{" "}
+            <a
+              href="https://github.com/mridulapbk08"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              https://github.com/mridulapbk08
             </a>
           </p>
         </div>

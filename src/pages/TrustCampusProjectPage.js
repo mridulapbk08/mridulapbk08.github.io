@@ -51,7 +51,8 @@ const TrustCampusProjectPage = () => {
       content: [
         "Evidence-Aware V4 achieved 82% decision accuracy and 42% answer coverage, compared with 74% and 18% for the reranked baseline.",
         "False rejection decreased from 60% to 20%, although V4's false-acceptance rate was 16.7%, compared with 3.3% for Reranked RAG.",
-        "The evaluation was conducted on an internal 50-question benchmark. Context-dependent questions remain a key limitation, and the results do not establish general reliability across institutions.",
+        "In paired exact McNemar tests against the reranked baseline, the coverage gain was statistically significant (p = 0.0005); the differences in decision accuracy (p = 0.39) and false acceptance (p = 0.13) were not.",
+        "The evaluation was conducted on an internal 50-question benchmark, and V4's sufficiency judge uses a longer, task-specific prompt than the baselines' short abstention instruction. Context-dependent questions remain a key limitation, and the results do not establish general reliability across institutions.",
       ],
     },
   ];
@@ -77,7 +78,7 @@ const TrustCampusProjectPage = () => {
         description="Evidence-Aware Retrieval-Augmented Generation for Reliable University Information Access. A research system that distinguishes evidence relevance from sufficiency, supports answer-or-abstain decisions, and evaluates the trade-off between answer coverage and unsupported conclusions."
         sections={sections}
         tech={tech}
-        paperUrl="https://github.com/mridulapbk08/trust-campus/blob/main/paper/TRUST_Campus_Research_Paper.pdf"
+        paperUrl="https://doi.org/10.5281/zenodo.23440215"
         githubUrl="https://github.com/mridulapbk08/trust-campus"
       />
 

@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/static/css/main.a8172b0b.css",
+    "main.css": "/static/css/main.aa8b2321.css",
     "main.js": "/static/js/main.c769079c.js",
     "static/js/453.acca0757.chunk.js": "/static/js/453.acca0757.chunk.js",
     "static/media/face_mask_tracker.png": "/static/media/face_mask_tracker.bc23d06e87ee339d127f.png",
@@ -22,12 +22,12 @@
     "static/media/software.avif": "/static/media/software.8b91dc00c6f0a3b82184.avif",
     "static/media/contact_me.webp": "/static/media/contact_me.b47fe8d69d2069a27cda.webp",
     "index.html": "/index.html",
-    "main.a8172b0b.css.map": "/static/css/main.a8172b0b.css.map",
+    "main.aa8b2321.css.map": "/static/css/main.aa8b2321.css.map",
     "main.c769079c.js.map": "/static/js/main.c769079c.js.map",
     "453.acca0757.chunk.js.map": "/static/js/453.acca0757.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.a8172b0b.css",
+    "static/css/main.aa8b2321.css",
     "static/js/main.c769079c.js"
   ]
 }

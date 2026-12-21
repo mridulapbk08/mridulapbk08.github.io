@@ -1,14 +1,10 @@
 {
   "files": {
     "main.css": "/static/css/main.400093f3.css",
-    "main.js": "/static/js/main.27f35d57.js",
+    "main.js": "/static/js/main.be59ebd1.js",
     "static/js/453.acca0757.chunk.js": "/static/js/453.acca0757.chunk.js",
     "static/media/face_mask_tracker.png": "/static/media/face_mask_tracker.bc23d06e87ee339d127f.png",
-    "static/media/solutions.png": "/static/media/solutions.6d2a96dba5c1fe155a48.png",
-    "static/media/self-healing-dashboard.png": "/static/media/self-healing-dashboard.2707547f57c4d797d47c.png",
-    "static/media/mindlance.png": "/static/media/mindlance.74cd315c683659bc3dbc.png",
-    "static/media/mahindra.png": "/static/media/mahindra.519fa59b8f8d4981e31d.png",
-    "static/media/accenture.png": "/static/media/accenture.d57c85164588f991a59a.png",
+    "static/media/self-healing-dashboard-overview.jpg": "/static/media/self-healing-dashboard-overview.f74740573a701bf7db77.jpg",
     "static/media/social-media.webp": "/static/media/social-media.a9f1e43e758f07c67738.webp",
     "static/media/AzureAdministrator_Certification.png": "/static/media/AzureAdministrator_Certification.26424c5867cca18eaf2f.png",
     "static/media/programming.jpg": "/static/media/programming.8427d48035563e7cf0a8.jpg",
@@ -23,11 +19,11 @@
     "static/media/software.avif": "/static/media/software.8b91dc00c6f0a3b82184.avif",
     "index.html": "/index.html",
     "main.400093f3.css.map": "/static/css/main.400093f3.css.map",
-    "main.27f35d57.js.map": "/static/js/main.27f35d57.js.map",
+    "main.be59ebd1.js.map": "/static/js/main.be59ebd1.js.map",
     "453.acca0757.chunk.js.map": "/static/js/453.acca0757.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.400093f3.css",
-    "static/js/main.27f35d57.js"
+    "static/js/main.be59ebd1.js"
   ]
 }

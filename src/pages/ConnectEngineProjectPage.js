@@ -6,7 +6,7 @@ const ConnectEngineProjectPage = () => {
     <ProjectDetailPage
       eyebrow="FULL-STACK DEVELOPMENT"
       title="Connect Engine"
-      description="A MERN-stack social-media platform designed for young adults and professionals with secure authentication, personalized feeds, responsive interfaces, and administrative capabilities."
+      description="A MERN-stack social-media platform designed for young adults and professionals with secure authentication, personalized feeds, responsive interfaces, and administrative capabilities. Built as a team project."
       tech={[
         "React",
         "Node.js",

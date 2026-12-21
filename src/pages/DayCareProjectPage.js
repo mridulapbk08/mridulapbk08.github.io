@@ -6,7 +6,7 @@ const DayCareProjectPage = () => {
     <ProjectDetailPage
       eyebrow="INFORMATION SYSTEMS"
       title="Day Care Management System"
-      description="A Java Swing desktop application for a day care center, managing student and teacher records, immunization information, performance data, and CSV-based workflows, with data stored in a db4o object database."
+      description="A Java Swing desktop application for a day care center, managing student and teacher records, immunization information, performance data, and CSV-based workflows, with data stored in a db4o object database. Built as a team project."
       tech={[
         "Java",
         "Swing",

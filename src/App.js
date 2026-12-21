@@ -16,7 +16,7 @@ import Footer from "./Footer";
 import MridulaImage from "./assets/images/Mridula_Prabhakar.jpg";
 import TrustCampusImage from "./assets/images/software.avif";
 import VeraSEImage from "./assets/images/programming.jpg";
-import SelfHealingImage from "./assets/images/self-healing-dashboard.png";
+import SelfHealingImage from "./assets/images/self-healing-dashboard-overview.jpg";
 import CloudImage from "./assets/images/cloud.webp";
 import CarRentalImage from "./assets/images/cars.webp";
 import DaycareImage from "./assets/images/daycare-software-system.jpg";
@@ -28,10 +28,6 @@ import Certification1Image from "./assets/images/GCPCerti.jpeg";
 import Certification2Image from "./assets/images/AzureFundamentals_Certification.png";
 import Certification3Image from "./assets/images/AzureAdministrator_Certification.png";
 
-import mindlanceLogo from "./assets/images/mindlance.png";
-import accentureLogo from "./assets/images/accenture.png";
-import CsSoftSolutionLogo from "./assets/images/solutions.png";
-import mahindraLogo from "./assets/images/mahindra.png";
 
 import AboutPage from "./pages/AboutPage.js";
 import TrustCampusProjectPage from "./pages/TrustCampusProjectPage.js";
@@ -115,6 +111,7 @@ const projects = [
     category: "Distributed Systems · Research",
     title: "Self-Healing Workflow Orchestration Framework",
     image: SelfHealingImage,
+    imagePosition: "left top",
     description:
       "An experimental Go-based workflow orchestration system comparing automated recovery policies across 2,000 workflow executions. Automated recovery raised workflow success from 44.8% to over 82%; the policies differed in recovery time and throughput rather than in success rate.",
     tech: [
@@ -205,7 +202,6 @@ const experiences = [
     year: "Feb 2026 — Present",
     company: "Mindlance Inc.",
     role: "Software Development Engineer",
-    logo: mindlanceLogo,
     description:
       "Developing enterprise applications and backend services across SaaS modules, working with APIs, relational databases, software validation, reliability improvements, and production debugging.",
     tech: [
@@ -219,7 +215,6 @@ const experiences = [
     year: "Sep — Dec 2024",
     company: "Mindlance Inc.",
     role: "Software Development Engineer Co-op",
-    logo: mindlanceLogo,
     description:
       "Developed Go, Echo, and MySQL backend services and Playwright-based automation for an automated job-application platform, improving query speed by 50% and cutting asynchronous processing from five minutes to 30 seconds.",
     tech: [
@@ -233,7 +228,6 @@ const experiences = [
     year: "Oct 2021 — Sep 2023",
     company: "Accenture",
     role: "Application Development Analyst",
-    logo: accentureLogo,
     description:
       "Built and enhanced enterprise applications using Java, Spring Boot, authentication systems, REST APIs, MVC frameworks, and responsive interfaces.",
     tech: [
@@ -247,7 +241,6 @@ const experiences = [
     year: "Mar — Jul 2021",
     company: "Tech Mahindra",
     role: "Software Development Intern",
-    logo: mahindraLogo,
     description:
       "Worked on an ERP application for CPWD focused on workflow automation, task scheduling, and centralized information management.",
     tech: [
@@ -259,7 +252,6 @@ const experiences = [
     year: "Jun — Jul 2020",
     company: "CS Soft Solutions",
     role: "Software Development Intern",
-    logo: CsSoftSolutionLogo,
     description:
       "Added dynamic functionality to the Diving Specials application and collaborated with the development team on user-facing software modules.",
     tech: [
@@ -480,6 +472,7 @@ function HomePage() {
                   <img
                     src={project.image}
                     alt={project.title}
+                  style={project.imagePosition ? { objectPosition: project.imagePosition } : undefined}
                   />
 
                   <div className="project-overlay" />
@@ -561,10 +554,6 @@ function HomePage() {
                     {experience.year}
                   </span>
 
-                  <img
-                    src={experience.logo}
-                    alt={`${experience.company} logo`}
-                  />
                 </div>
 
                 <h3>{experience.company}</h3>

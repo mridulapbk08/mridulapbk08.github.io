@@ -19,7 +19,7 @@ const SelfHealingProjectPage = () => {
         {
           title: "Distributed Workflow Orchestration",
           content:
-            "Built a distributed workflow orchestration platform using Golang, Redis, PostgreSQL, Docker, and Next.js. The system processes workflows through Redis-backed durable queues and concurrent worker pools.",
+            "Built a distributed workflow orchestration platform using Golang, Redis, PostgreSQL, Docker, and Next.js. The system processes workflows through a Redis task queue and concurrent worker pools, and stores task state in PostgreSQL.",
         },
         {
           title: "Self-Healing Recovery",

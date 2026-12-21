@@ -6,7 +6,7 @@ const CarRentalProjectPage = () => {
     <ProjectDetailPage
       eyebrow="DATABASE SYSTEMS"
       title="Car Rental System"
-      description="A database-driven car rental management system designed around optimized SQL architecture, secure data handling, workflow automation, and operational visualization."
+      description="A database-driven car rental management system designed around optimized SQL architecture, secure data handling, workflow automation, and operational visualization. Built as a team project."
       tech={[
         "SQL Server",
         "JavaScript",

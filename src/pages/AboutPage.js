@@ -11,7 +11,7 @@ const AboutPage = () => {
           I’m Mridula Prabhakar, a software engineer and independent
           researcher based in Boston. I work as a Software Development
           Engineer at Mindlance, building full-stack features and backend
-          services for enterprise SaaS products. I earned my M.S. in Software Engineering Systems from Northeastern University in December 2025 and a
+          services for enterprise SaaS products. I earned my M.S. in Software Engineering Systems from Northeastern University (2025) and a
           B.Tech. in Computer Science and Engineering from Guru Gobind Singh
           Indraprastha University (2021).
         </p>

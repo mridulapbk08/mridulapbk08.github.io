@@ -6,7 +6,7 @@ const ProShopProjectPage = () => {
     <ProjectDetailPage
       eyebrow="WEB ENGINEERING"
       title="Pro Shop"
-      description="A full-stack MERN e-commerce application for sports equipment, combining product search, cart and order management, PayPal sandbox payments, customer reviews and ratings, and an admin dashboard."
+      description="A full-stack MERN e-commerce application for sports equipment, combining product search, cart and order management, PayPal sandbox payments, customer reviews and ratings, and an admin dashboard. Built while following Brad Traversy’s ProShop course."
       tech={[
         "React",
         "Node.js",

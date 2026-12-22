@@ -151,14 +151,6 @@ const TrustCampusProjectPage = () => {
             ))}
           </div>
 
-          <p className="trust-research-caveat">
-            <strong>Research limitation:</strong>{" "}
-            The reranked baseline achieved a lower
-            false-acceptance rate of 3.3%. Higher overall
-            decision accuracy does not establish that
-            Evidence-Aware V4 is safer on every metric.
-          </p>
-
           <a
             className="trust-research-github"
             href="https://github.com/mridulapbk08/trust-campus#interactive-research-demo"
